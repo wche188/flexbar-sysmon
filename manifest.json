@@ -1,0 +1,74 @@
+{
+  "name": "SysMon",
+  "uuid": "com.jun.sysmon",
+  "version": "v1.0.0",
+  "author": "jun",
+  "entry": "backend/plugin.cjs",
+  "description": "CPU, RAM and GPU progress bars drawn on the Flexbar",
+  "repo": "",
+  "sdk": {
+    "version": "1.0.7"
+  },
+  "software": {
+    "minimumVersion": "2.0.0"
+  },
+  "os": [
+    {
+      "platform": "mac",
+      "minimumVersion": "10.15"
+    }
+  ],
+  "device": [
+    {
+      "name": "flexbar",
+      "version": "1.0.0"
+    }
+  ],
+  "configPage": "",
+  "keyLibrary": {
+    "title": "SysMon",
+    "style": {
+      "icon": "mdi mdi-gauge"
+    },
+    "children": [
+      {
+        "title": "CPU / RAM / GPU",
+        "tip": "Three live progress bars",
+        "cid": "com.jun.sysmon.bars",
+        "config": {
+          "keyType": "directDraw",
+          "platform": [
+            "mac"
+          ]
+        },
+        "style": {
+          "icon": "mdi mdi-gauge",
+          "width": 240
+        },
+        "data": {}
+      },
+      {
+        "title": "CPU / RAM / GPU (bar)",
+        "tip": "Three live progress bars - place on home page or fixed bar, shows without selecting",
+        "cid": "com.jun.sysmon.bars2",
+        "config": {
+          "keyType": "default",
+          "clickable": false,
+          "platform": [
+            "mac"
+          ]
+        },
+        "style": {
+          "icon": "mdi mdi-gauge",
+          "width": 720
+        },
+        "data": {}
+      }
+    ]
+  },
+  "local": {
+    "en": {
+      "PluginName": "SysMon"
+    }
+  }
+}
